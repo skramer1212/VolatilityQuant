@@ -19,6 +19,7 @@ Feature 1A: Single-Stock Model Development
 - Developed forecasting workflows and evaluated model performance using Mean Absolute Error (MAE).
 - Created comparative visualizations to assess forecasting accuracy across models.
 Key Result: The Historical Baseline model achieved the lowest MAE in the single-stock NVDA evaluation.
+
 Feature 1B: Multi-Stock Model Evaluation
 - Extended model evaluation across five equities: AAPL, MSFT, NVDA, TSLA, and SPY.
 - Compared Historical Baseline, GARCH, and XGBoost forecasting performance across multiple assets.

@@ -12,7 +12,7 @@ The project explores several approaches to volatility forecasting:
 The broader project aims to develop an interactive platform incorporating volatility forecasting, options pricing, implied volatility analysis, dynamic delta-hedging strategies, and historical stress testing.
 
 Individual Contributions
-My contributions focused on Feature 1A and Feature 1B, involving the development and evaluation of volatility forecasting models.
+My contributions focused on Feature 1A and Feature 1B (in the notebooks folder), involving the development and evaluation of volatility forecasting models.
 
 Feature 1A: 
 - Developed and compared Historical Baseline, GARCH, and XGBoost volatility forecasting models using NVIDIA (NVDA) stock data.

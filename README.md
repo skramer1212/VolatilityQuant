@@ -30,7 +30,7 @@ Compared Historical Baseline, GARCH, and XGBoost forecasting performance across 
 
 Implemented model evaluation using MAE, RMSE, bias, and QLIKE.
 
-Developed comparative visualizations, including a multi-stock MAE comparison and model accuracy heatmap.
+Developed comparative visualizations, including a multi-stock MAE comparison, and evaluated model accuracy across assets.
 
 Key Result: XGBoost achieved the lowest MAE across all five assets in the multi-stock evaluation.
 

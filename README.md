@@ -13,6 +13,7 @@ The broader project aims to develop an interactive platform incorporating volati
 
 Individual Contributions
 My contributions focused on Feature 1A and Feature 1B, involving the development and evaluation of volatility forecasting models.
+
 Feature 1A: 
 - Developed and compared Historical Baseline, GARCH, and XGBoost volatility forecasting models using NVIDIA (NVDA) stock data.
 - Implemented historical volatility estimation using rolling 20-day standard deviations of log returns.

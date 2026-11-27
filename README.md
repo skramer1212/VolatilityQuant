@@ -13,14 +13,14 @@ The broader project aims to develop an interactive platform incorporating volati
 
 Individual Contributions
 My contributions focused on Feature 1A and Feature 1B, involving the development and evaluation of volatility forecasting models.
-Feature 1A: Single-Stock Model Development
+Feature 1A: 
 - Developed and compared Historical Baseline, GARCH, and XGBoost volatility forecasting models using NVIDIA (NVDA) stock data.
 - Implemented historical volatility estimation using rolling 20-day standard deviations of log returns.
 - Developed forecasting workflows and evaluated model performance using Mean Absolute Error (MAE).
 - Created comparative visualizations to assess forecasting accuracy across models.
 Key Result: The Historical Baseline model achieved the lowest MAE in the single-stock NVDA evaluation.
 
-Feature 1B: Multi-Stock Model Evaluation
+Feature 1B: 
 - Extended model evaluation across five equities: AAPL, MSFT, NVDA, TSLA, and SPY.
 - Compared Historical Baseline, GARCH, and XGBoost forecasting performance across multiple assets.
 - Implemented model evaluation using MAE, RMSE, bias, and QLIKE.
@@ -29,9 +29,11 @@ Key Result: XGBoost achieved the lowest MAE across all five assets in the multi-
 
 Project Notebooks
 
-The following notebooks contain my individual contributions:
-Feature 1A: Single-Stock Model Development
-Feature 1B: Multi-Stock Model Evaluation
+Feature1A_Model_Development_Clean
+
+Feature1A_with_Parameter_Stability
+
+Feature1B_Multi_Ticker_clean_
 
 Visualizations
 The following visualizations were developed as part of my contributions:

@@ -1,6 +1,6 @@
 # VolatilityQuant
 
-##Project Overview
+##Project Overview##
 
 Volatility Quant is a collaborative quantitative finance project focused on forecasting stock market volatility through statistical modeling and machine learning techniques.
 

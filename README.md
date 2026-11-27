@@ -27,6 +27,12 @@ Feature 1B: Multi-Stock Model Evaluation
 - Developed comparative visualizations to assess model accuracy across assets.
 Key Result: XGBoost achieved the lowest MAE across all five assets in the multi-stock evaluation.
 
+Project Notebooks
+
+The following notebooks contain my individual contributions:
+Feature 1A: Single-Stock Model Development
+Feature 1B: Multi-Stock Model Evaluation
+
 Visualizations
 The following visualizations were developed as part of my contributions:
 - NVDA Model Comparison: Historical Baseline, GARCH, and XGBoost forecasting accuracy.

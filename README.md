@@ -38,5 +38,6 @@ The following graphs were developed as part of my contributions:
 - Five-Stock Model Comparison: Comparative MAE performance across AAPL, MSFT, NVDA, TSLA, and SPY.
 
 Acknowledgment
+
 This was a collaborative project developed through the Erdős Institute. The repository represents the team's work, while the contributions described above identify my individual work on Features 1A and 1B.
 

@@ -3,14 +3,14 @@
 Project Overview
 Volatility Quant is a collaborative quantitative finance project focused on forecasting stock market volatility through statistical modeling and machine learning techniques.
 
-The project explores several approaches to volatility forecasting:
+The project explores several methods for volatility forecasting:
 - Historical volatility estimation
 - Generalized Autoregressive Conditional Heteroskedasticity (GARCH) models
 - Machine learning-based prediction using XGBoost
 The broader project aims to develop an interactive platform incorporating volatility forecasting, options pricing, implied volatility analysis, dynamic delta-hedging strategies, and historical stress testing.
 
 Individual Contributions
-My contributions focused on Feature 1A and Feature 1B (in the notebooks folder), involving the development and evaluation of volatility forecasting models.
+My contributions focused on Feature 1A and Feature 1B (in the notebooks folder), involving the creation and analysis of volatility forecasting models.
 
 Feature 1A: 
 - Developed and compared Historical Baseline, GARCH, and XGBoost volatility forecasting models using NVIDIA (NVDA) stock data.

@@ -28,9 +28,9 @@ Key Result: XGBoost achieved the lowest MAE across all five assets in the multi-
 
 Project Notebooks
 
-Feature1A_Model_Development_Clean
+Feature1A_Model_Development_Clean.ipynb
 
-Feature1B_Multi_Ticker_clean_
+Feature1B_Multi_Ticker_Clean_(1) (1).ipynb
 
 Graphs
 The following graphs were developed as part of my contributions:

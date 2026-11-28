@@ -1,7 +1,5 @@
 # VolatilityQuant
 
-Stock Volatility Forecasting Using Statistical Modeling and Machine Learning
-
 Project Overview
 Volatility Quant is a collaborative quantitative finance project focused on forecasting stock market volatility through statistical modeling and machine learning techniques.
 
@@ -36,8 +34,8 @@ Feature1A_with_Parameter_Stability
 
 Feature1B_Multi_Ticker_clean_
 
-Visualizations
-The following visualizations were developed as part of my contributions:
+Graphs
+The following graphs were developed as part of my contributions:
 - NVDA Model Comparison: Historical Baseline, GARCH, and XGBoost forecasting accuracy.
 - Five-Stock Model Comparison: Comparative MAE performance across AAPL, MSFT, NVDA, TSLA, and SPY.
 

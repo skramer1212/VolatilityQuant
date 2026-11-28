@@ -16,21 +16,19 @@ Feature 1A:
 - Developed and compared Historical Baseline, GARCH, and XGBoost volatility forecasting models using NVIDIA (NVDA) stock data.
 - Implemented historical volatility estimation using rolling 20-day standard deviations of log returns.
 - Developed forecasting workflows and evaluated model performance using Mean Absolute Error (MAE).
-- Created comparative visualizations to assess forecasting accuracy across models.
+- Created comparative graphs to assess forecasting accuracy across models.
 Key Result: The Historical Baseline model achieved the lowest MAE in the single-stock NVDA evaluation.
 
 Feature 1B: 
 - Extended model evaluation across five equities: AAPL, MSFT, NVDA, TSLA, and SPY.
 - Compared Historical Baseline, GARCH, and XGBoost forecasting performance across multiple assets.
 - Implemented model evaluation using MAE, RMSE, bias, and QLIKE.
-- Developed comparative visualizations to assess model accuracy across assets.
+- Developed comparative graphs to assess model accuracy across assets.
 Key Result: XGBoost achieved the lowest MAE across all five assets in the multi-stock evaluation.
 
 Project Notebooks
 
 Feature1A_Model_Development_Clean
-
-Feature1A_with_Parameter_Stability
 
 Feature1B_Multi_Ticker_clean_
 
@@ -39,6 +37,6 @@ The following graphs were developed as part of my contributions:
 - NVDA Model Comparison: Historical Baseline, GARCH, and XGBoost forecasting accuracy.
 - Five-Stock Model Comparison: Comparative MAE performance across AAPL, MSFT, NVDA, TSLA, and SPY.
 
-Acknowledgments
-This was a collaborative project developed as part of Team 11 through the Erdős Institute. The repository represents the broader team's work, while the contributions described above identify my individual work on Features 1A and 1B.
+Acknowledgment
+This was a collaborative project developed through the Erdős Institute. The repository represents the team's work, while the contributions described above identify my individual work on Features 1A and 1B.
 
